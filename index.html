@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Channbot – Log in or register</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="brand">
+    <img class="logo" src="Chann.png" alt="Channbot logo">
+    <div><h1>Channbot</h1><p>Bisan asa mo mutago makita tamo</p></div>
+  </div>
+
+  <div class="card">
+    <div class="tabs" role="tablist">
+      <button id="tabLogin" role="tab" aria-selected="true" type="button">Log in</button>
+      <button id="tabReg" role="tab" aria-selected="false" type="button">Register</button>
+    </div>
+
+    <form id="form" novalidate>
+      <label for="phone">Phone number</label>
+      <div class="field">
+        <span class="prefix">PH +63</span>
+        <input id="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="9XX XXX XXXX" maxlength="10">
+      </div>
+
+      <label for="pw">Password</label>
+      <div class="field">
+        <input id="pw" type="password" autocomplete="current-password" placeholder="Enter your password">
+        <button class="toggle" type="button" data-for="pw">Show</button>
+      </div>
+      <p class="hint" id="pwHint" hidden>Use 8 to 20 characters.</p>
+
+      <div id="confirmBox" hidden>
+        <label for="pw2">Confirm password</label>
+        <div class="field">
+          <input id="pw2" type="password" autocomplete="new-password" placeholder="Enter it again">
+          <button class="toggle" type="button" data-for="pw2">Show</button>
+        </div>
+      </div>
+
+      <p class="err" id="msg" role="alert"></p>
+      <button class="submit" id="go" type="submit">Log in</button>
+    </form>
+  </div>
+  <p class="demo">Pa unhanay ra gd kong ma ulahi ka pildi ka.</p>
+</main>
+
+<script src="home.js"></script>
+</body>
+</html>

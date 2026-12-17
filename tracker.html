@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Channbot – Savings Tracker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="tracker.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="brand">
+    <img class="logo" src="Chann.png" alt="Channbot logo">
+    <div><h1>Channbot</h1><p>Your savings tracker</p></div>
+  </div>
+
+  <section class="card" aria-live="polite">
+    <div class="sub">Saved so far</div>
+    <div class="balance" id="saved">₱0.00</div>
+    <div class="bar"><span id="fill"></span></div>
+    <div class="sub" id="goalText">Set a goal to track your progress.</div>
+  </section>
+
+  <section class="card">
+    <h2>Savings goal</h2>
+    <label for="goalName">What are you saving for?</label>
+    <div class="field"><input id="goalName" placeholder="e.g. Laptop"></div>
+    <label for="goalAmt">Target amount (₱)</label>
+    <div class="field"><input id="goalAmt" type="number" min="1" inputmode="decimal" placeholder="10000"></div>
+    <button class="submit" id="saveGoal" type="button">Save goal</button>
+  </section>
+
+  <section class="card">
+    <h2>Add savings</h2>
+    <label for="amt">Amount (₱)</label>
+    <div class="field"><input id="amt" type="number" min="1" inputmode="decimal" placeholder="200"></div>
+    <label for="memo">Note (optional)</label>
+    <div class="field"><input id="memo" placeholder="e.g. Allowance"></div>
+    <p class="err" id="msg"></p>
+    <button class="submit" id="add" type="button">Add savings</button>
+  </section>
+
+  <section class="card">
+    <h2>Withdraw</h2>
+    <p class="sub">Available: <strong id="avail">₱0.00</strong></p>
+    <label for="wAmt">Amount to withdraw (₱)</label>
+    <div class="field"><input id="wAmt" type="number" min="1" inputmode="decimal" placeholder="200"></div>
+    <label for="wTo">Withdraw to</label>
+    <div class="field"><select id="wTo"><option>GCash</option><option>Maya</option><option>Bank</option><option>Cash</option></select></div>
+    <label for="wRef">Reference number (optional)</label>
+    <div class="field"><input id="wRef" placeholder="From your GCash receipt"></div>
+    <label for="wMemo">Reason (optional)</label>
+    <div class="field"><input id="wMemo" placeholder="e.g. School project"></div>
+    <p class="err" id="wMsg" role="alert"></p>
+    <button class="submit" id="wBtn" type="button">Withdraw from savings</button>
+    <p class="hint">This only records your withdrawal. It doesn't send money. Send it yourself in your GCash, Maya, or bank app, then add the reference number here.</p>
+  </section>
+
+  <section class="card">
+    <h2>Withdrawal records</h2>
+    <ul id="wList"></ul>
+  </section>
+
+  <section class="card">
+    <h2>Growth calculator</h2>
+    <p class="sub">See what your savings could be worth at a realistic yearly rate.</p>
+    <label for="cStart">Starting amount (₱)</label>
+    <div class="field"><input id="cStart" type="number" min="0" inputmode="decimal" value="1000"></div>
+    <label for="cDaily">Add each day (₱)</label>
+    <div class="field"><input id="cDaily" type="number" min="0" inputmode="decimal" value="50"></div>
+    <label for="cRate">Interest rate per year (%)</label>
+    <div class="field"><input id="cRate" type="number" min="0" step="0.1" inputmode="decimal" value="5"></div>
+    <p class="err" id="cMsg"></p>
+    <table class="calc" id="cOut"></table>
+    <p class="hint">Estimates only. Interest is added daily. Real savings accounts pay a few percent per year, never per day.</p>
+  </section>
+
+  <section class="card">
+    <h2>History</h2>
+    <ul id="list"></ul>
+    <button class="ghost" id="reset" type="button">Clear all data<s/button>
+  </section>
+
+  <p class="demo"><a href="index.html">Log out</a></p>
+  <p class="demo"><a href="home.css">Log out</a></p>
+</main>
+<script src="tracker.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+h2{font-size:1.05rem;margin:0 0 4px}
+.card{margin-bottom:16px}
+.sub{color:var(--muted);font-size:.9rem}
+.balance{font-size:2.4rem;font-weight:700;letter-spacing:-.02em}
+.bar{height:12px;border-radius:999px;background:var(--blue-soft);overflow:hidden;margin:14px 0 8px}
+.bar span{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--hero-a),var(--hero-b));transition:width .4s}
+.field select{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);padding:15px 14px;font:inherit}
+.field select:focus{outline:none}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+li:first-child{border-top:0}
+li .in{color:var(--green);font-weight:600}
+li .out{color:var(--red);font-weight:600}
+li.empty{color:var(--muted);justify-content:center}
+.ghost{width:100%;margin-top:10px;padding:12px;border:1.5px solid var(--line);border-radius:14px;background:transparent;color:var(--muted);font:inherit;font-weight:600;cursor:pointer}
+.demo a{color:var(--blue);font-weight:600}
+
+.calc{width:100%;border-collapse:collapse;margin-top:6px;font-size:.92rem}
+.calc th,.calc td{text-align:right;padding:9px 4px;border-top:1px solid var(--line)}
+.calc th:first-child,.calc td:first-child{text-align:left}
+.calc thead th{border-top:0;color:var(--muted);font-weight:600;font-size:.8rem}
+.calc td.gain{color:var(--green);font-weight:600}
